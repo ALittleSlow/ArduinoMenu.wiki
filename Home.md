@@ -1,4 +1,4 @@
-These my "developmental" pages for the Wiki on the [main fork](https://github.com/neu-rah/ArduinoMenu/wiki).
+These are my "developmental" pages for the Wiki on the [main fork](https://github.com/neu-rah/ArduinoMenu/wiki).
 
 ## class(?) menuOut
 ### Methods
