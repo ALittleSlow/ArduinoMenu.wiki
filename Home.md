@@ -6,7 +6,8 @@ print()
 
 ## class menuRoot(?)
 ### Properties
-enabled
+enabled     enum status {disabledStatus=0,enabledStatus=1};
+
 
 ## class navRoot
 ### Properties
