@@ -1,1 +1,19 @@
-These my "developmental" pages for the Wiki on the [https://github.com/neu-rah/ArduinoMenu/wiki main fork].
+These my "developmental" pages for the Wiki on the [main fork](https://github.com/neu-rah/ArduinoMenu/wiki).
+
+## class(?) menuOut
+### Methods
+print()
+
+## class menuRoot(?)
+### Properties
+enabled
+
+## class navRoot
+### Properties
+idleTask
+
+boolean showTitle - if true, show the menu title on the panel, otherwise don't
+### Methods
+doInput()
+
+doOutput()
