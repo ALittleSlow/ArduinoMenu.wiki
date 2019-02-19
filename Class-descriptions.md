@@ -27,7 +27,7 @@ idx_t sz() - const {return target->sz();}
 
 prompt& selected() - returns address of currently selected menu option
 
-bool wrap() - if true, navigating past end of menu wraps to beginning of menu. Set wrap using style |= wrapStyle
+bool wrap() - if true, navigating past end of menu wraps to beginning of menu. Disabled by default. Set wrap by passing "wrapStyle" in the styles parameter of the MENU macro
 
 result event(eventMask e,idx_t i);//send event to item index i
 
